@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+	@apply h-dvh bg-gray-300 font-roboto;
+}
+
+.shadow-custom {
+  box-shadow: 
+    0px 5px 11px 0px #0000001A,
+    0px 20px 20px 0px #00000017,
+    0px 45px 27px 0px #0000000D,
+    0px 79px 32px 0px #00000003;
+}
